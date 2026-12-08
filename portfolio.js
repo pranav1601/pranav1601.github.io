@@ -48,7 +48,7 @@ if (!current && legacy) {
             const exit = wrapper.animate([
                 { opacity: 1, transform: "translateX(0)" },
                 { opacity: 0, transform: "translateX(-12px)" }
-            ], { duration: 260, easing: "ease-in-out", fill: "forwards" });
+            ], { duration: 80, easing: "ease-in-out", fill: "forwards" });
             try {
                 await exit.finished;
             } finally {
