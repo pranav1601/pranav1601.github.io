@@ -450,3 +450,10 @@ animation: wiggle 0.5s ease-in-out;
     }
 
 }
+.home-page header { width: 90%; }
+.home-page main { width: 0; }
+.home-page nav li a { animation: wiggle 1s ease-in-out infinite; }
+.section-page header { width: 30%; }
+.section-page main { width: 60%; }
+.section-page nav li span { display: none; }
+.section-page .arrow-left { display: block; box-sizing: border-box; text-decoration: none; }

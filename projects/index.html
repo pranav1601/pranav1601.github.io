@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTGF90B2MB"></script>
+    <meta charset="UTF-8">
+    
+    <title>Projects | Pranav Agarwal</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <meta name="viewport" content="width=1024">
+</head>
+<body class="section-page">
+    <div class="wrapper">
+        <main>
+            <section id="projects">
+                <h2>📁 Projects</h2>
+
+                <h3>Lane Detection for Autonomous Driving Using Attention</h3>
+                <p>This project implemented advanced lane detection techniques using <strong>PyTorch</strong> and <strong>OpenCV</strong>, crucial for improving the navigation systems of autonomous vehicles. The approach involved comparing a standard <strong>UNet model</strong> with a custom variant featuring <strong>residual blocks</strong> and <strong>attention mechanisms</strong> for enhanced lane marking detection accuracy that take into account the current data stream along with past knowledge to make predictions. The attention mechanism helps in the model focusing the relevant details of the image. The <strong>TUSimple dataset</strong> was used, showcasing multi-lane highway scenarios under varying conditions.</p>
+                <p>Key steps included preprocessing with grayscale conversion, Gaussian blur, and Canny edge detection, followed by random transformations to augment the dataset. The custom UNet model excelled at detecting lanes even in obstructed views, illustrating the advantages of attention-focused segmentation.</p>
+                <p><strong>Technologies Used:</strong> Python, PyTorch, OpenCV, UNet, Attention Mechanisms</p>
+                <img src="/output_collated_video (1).gif" alt="Lane Detection GIF" class="project-gif">
+                <p><a href="https://github.com/pranav1601/lane-detection-with-attention" target="_blank"><i class="fab fa-github"></i> View on GitHub</a> | <a href="https://medium.com/@pranav.agarw/lane-detection-for-autonomous-driving-using-attention-5f2798c4ab61" target="_blank"><i class="fab fa-medium"></i> Read Article on Medium</a></p>
+
+                <h3>Duplicate Detection in Job Postings using NLP and Milvus</h3>
+                <p>The goal of this project was to solve the prevalent issue of <strong>duplicate job postings</strong> across multiple platforms. Using <strong>NLP techniques</strong>, I developed a system that could analyze and understand the semantic content of job descriptions. By implementing a <strong>vector search</strong> powered by <strong>Milvus</strong>, the system effectively identified and flagged duplicate postings, thereby enhancing the quality and trustworthiness of job boards.</p>
+                <p>Further development included optimizing the <strong>Sentence Transformers</strong> for better context capture and refining the <strong>cosine similarity</strong> calculations to improve the precision of duplicate detection. This refinement allowed the system to scale efficiently, adapting to new job postings and maintaining high accuracy over time. The project exemplifies how targeted AI solutions can address specific industry challenges, improving operational efficiency and user experience.</p>
+                <p>The application of cosine similarity also helped in the development of RAGs when finding the closes job description.</p>
+                <p><strong>Key Skills:</strong> NLP, Milvus, Sentence Transformers, Python, Cosine Similarity, Vector Search.</p>
+                <p><a href="https://github.com/pranav1601/duplicate-detection-job-posting" target="_blank">GitHub</a></p>
+                
+                <h3>Forest Fire Detection Using Classifiers and Transfer Learning</h3>
+                <p>This project aimed to enhance <strong>forest fire detection</strong> capabilities through the use of sophisticated <strong>machine learning classifiers</strong> and <strong>transfer learning</strong> techniques. By integrating <strong>SVMs, KNN, and Naive Bayes</strong> with pre-trained models such as <strong>Inception</strong> and <strong>VGG19</strong>, I significantly improved the accuracy and speed of detection. The application of these advanced techniques allowed for early identification of fire outbreaks, potentially saving landscapes and lives by facilitating quicker response times.</p>
+                <p>The project also involved extensive data gathering and processing, where I implemented <strong>image recognition</strong> and processing technologies to identify fire characteristics from satellite imagery. The success of this project not only demonstrated the effectiveness of combining multiple machine learning strategies but also set a precedent for future environmental monitoring technologies.</p>
+                <p><strong>Key Skills:</strong> Machine Learning, SVM, KNN, Naive Bayes, Transfer Learning, Image Processing, Python, Inception, VGG19.</p>
+                <p><a href="https://ieeexplore.ieee.org/document/9507958" target="_blank">IEEE</a> | <a href="https://github.com/pranav1601/Forest-fire-detection-using-classifiers-and-transfer-learning" target="_blank">GitHub</a></p>
+                
+                
+                <h3>Credit Reporting Trends Analysis</h3>
+                <p>This project leveraged <strong>Python, Pandas, Seaborn</strong>, and <strong>NumPy</strong> to process and visualize data trends within credit reporting. Focusing on predictive analytics, it identified key trends affecting credit scores and market conditions, using comprehensive datasets from <strong>Equifax, Experian, and TransUnion</strong>.</p>
+                <p>By analyzing historical data, the project forecasted significant trends and their impacts on future credit activities, providing valuable insights for financial institutions and policymakers. This analysis was instrumental in developing strategies that align with evolving market dynamics.</p>
+                <p><strong>Technologies Used:</strong> Python, Pandas, Seaborn, NumPy</p>
+                <div class="projects-images">
+                    <img src="/complaints-1.png" alt="complaints-1">
+                    <img src="/complaints-2.png" alt="complaints-2">
+                    <img src="/complaints-3.png" alt="complaints-3">
+                </div>
+                <p><a href="https://github.com/pranav1601/complaints-analysis" target="_blank"> GitHub</a> | <a href="https://medium.com/@pranav.agarw/unveiling-insights-a-deep-dive-into-credit-reporting-9878287af0a2" target="_blank"> Medium</a></p>
+                
+                
+                <h3>Bombay Stock Exchange Equity Analysis</h3>
+                <p>This project developed a comprehensive web application designed to monitor and analyze the daily performance of equities on the <strong>Bombay Stock Exchange</strong>. Utilizing real-time <strong>data scraping</strong> techniques, the system provided updated stock performance metrics that were crucial for day traders and long-term investors alike. The incorporation of <strong>machine learning algorithms</strong> allowed for predictive analysis, offering forecasts that helped users make informed investment decisions.</p>
+                <p>The backend of the application was powered by sophisticated <strong>data cleaning</strong> and analysis routines, ensuring data integrity and relevance. By employing advanced <strong>data visualization</strong> tools, the platform presented complex data in an accessible format, enabling users to quickly grasp market trends and variances. This project showcased the potential of integrating financial data with modern technology to create powerful analytical tools that empower users with actionable insights.</p>
+                <p><strong>Key Skills:</strong> Data Scraping, Data Cleaning, Machine Learning, Python, JavaScript, Predictive Analytics, Data Visualization.</p>
+                <p><a href="https://github.com/pranav1601/bhavcopy-equities" target="_blank">GitHub</a></p>
+            </section>
+        </main>
+    </div>
+    <script src="/portfolio.js"></script>
+</body>
+</html>
