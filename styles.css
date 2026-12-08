@@ -395,65 +395,16 @@ animation: wiggle 0.5s ease-in-out;
     color: #ffffff; /* Keeps text color white */
 }
 
-@media only screen and (max-width: 1079px) {
-    body {
-        font-size: 80%;
-        
-    }
-    /* h1 {
-        font-size: 70%
-    }*/
-    /* h3 {
-        font-size: 100%
-    } */
-    /* li {
-        font-size: 70%
-    }
-    a {
-        font-size: 70%
-    }
-    p {
-        font-size: 70%
-    }  */
-    p{
-        font-size: 120%;
-    }
-    li{
-        font-size: 110%;
-    }
-    #profile-pic {
-        width: 40%;
-        height:auto
-    }
-    .education-images img{
-        width: 50%;
-        height:auto
-    }
-    .experience-images img{
-        width: 50%;
-        height:auto
-    }
-    .projects-images img{
-        width: 50%;
-        height: auto;
-    }
-    .activity-images img{
-        width: 50%;
-        height:auto
-    }
-    .bio-images img{
-        width: 50%;
-        height:auto
-    }
-    .wiggle{
-        font-size: 90%
-    }
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition { navigation: auto; }
 
+    ::view-transition-old(root) { animation-duration: 140ms; }
+    ::view-transition-new(root) { animation-duration: 220ms; }
+
+    .section-page main { animation: section-enter 320ms ease-out both; }
 }
-.home-page header { width: 90%; }
-.home-page main { width: 0; }
-.home-page nav li a { animation: wiggle 1s ease-in-out infinite; }
-.section-page header { width: 30%; }
-.section-page main { width: 60%; }
-.section-page nav li span { display: none; }
-.section-page .arrow-left { display: block; box-sizing: border-box; text-decoration: none; }
+
+@keyframes section-enter {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}

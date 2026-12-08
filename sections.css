@@ -1,0 +1,39 @@
+body { font-family: Roboto, Arial, sans-serif; }
+.wrapper {
+    width: min(1180px, 94%);
+    display: grid;
+    grid-template-columns: minmax(185px, 1fr) minmax(135px, .65fr) minmax(0, 3fr);
+    gap: clamp(12px, 2vw, 32px);
+}
+header, nav, main { width: auto; min-width: 0; }
+header {
+    text-align: center;
+    overflow-wrap: anywhere;
+    font-size: .95rem;
+}
+header p { width: 100%; margin-inline: 0; }
+header a { padding-inline: 0; }
+header #profile-pic { margin-inline: 0; }
+nav ul { width: 100%; }
+nav ul li a { text-align: left; }
+nav .arrow-left { box-sizing: border-box; font-size: 1rem; text-decoration: none; }
+main { overflow: visible; }
+section { text-align: left; }
+#projects article { width: 100%; padding-bottom: 1.5rem; border-bottom: 1px solid #cddde2; }
+#projects article:last-child { border: 0; }
+main img { max-width: 100%; }
+main [class$="-images"] { flex-wrap: wrap; justify-content: center; gap: .5rem; }
+
+@media (max-width: 850px) {
+    .wrapper { width: min(94%, 650px); display: flex; flex-direction: column; gap: .75rem; }
+    header, nav { position: static; height: auto; padding-top: 1rem; }
+    nav ul { display: flex; flex-wrap: wrap; gap: .5rem; }
+    nav ul li { width: auto; margin: 0; }
+    section { min-height: auto; padding: .5rem; }
+    header h1 { font-size: 1.85rem; }
+    h2 { font-size: 1.65rem; }
+    h3 { font-size: 1.3rem; }
+    .section-page header p { display: none; }
+    .section-page #profile-pic { width: 60px; }
+    .section-page header .profile-role, .section-page header p:last-child { display: block; }
+}
