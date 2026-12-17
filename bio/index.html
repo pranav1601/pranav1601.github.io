@@ -16,10 +16,25 @@
         <main>
             <section id="bio">
                 <h2>👤 About Me</h2>
-                <p>I’m a data scientist at CVS Health in Salt Lake City. I studied data science at UC Irvine, where I worked on predicting breast cancer survival from pathology images. Today, one of the questions I work on is when patients might reach their out-of-pocket spending limits.</p>
+                <p>I’m Pranav Agarwal, a data scientist at CVS Health in Salt Lake City with a master’s in Data Science from UC Irvine. I build tools that help people trust the numbers in a report. My work spans search relevance, constrained tool calling, and agentic systems that choose where to look for evidence.</p>
+
+                <h3>Retrieval and tool calling at CVS Health</h3>
+                <p>When someone asks how a published figure was calculated, the wording in their question can differ from the definition used in the report. I built a retrieval ledger that expands queries with synonyms, uses BM25 over a SQLite FTS5 index to find candidate definitions, and reranks them with a language model. The share of published figures we could trace to their definitions rose from <strong>9% to 89%</strong>.</p>
+                <p>To measure the contribution of reranking, I randomized queries between BM25 alone and BM25 with the reranker. The correct definition appeared in the first three results for <strong>92% of queries, up from 86%</strong>. I also tracked 95th-percentile query latency to understand the cost for users who waited longest.</p>
+                <p>For database questions, I constrained the model to produce structured JSON tool calls. Each table has its own set of valid query patterns, and the application checks the call against its schema. This approach achieved <strong>98% query-generation accuracy</strong>.</p>
+
+                <h3>Agentic retrieval for supply-chain research</h3>
+                <p>In a separate project, I built an agent that answers questions about Global Reporting Initiative standards. Given a question about supplier assessments, the agent first selects a document graph. BM25 can recover an exact disclosure term, FAISS vector search can find a passage phrased differently, and Neo4j queries can follow relationships within the standard. A language model uses the retrieved evidence to compose the answer.</p>
+                <p>The ingestion pipeline checks publication metadata for updates and uses LlamaParse to extract document content. FastAPI endpoints let me index publications, reload the agent, and query the collection. <a class="custom-link" href="https://github.com/pranav1601/Hybrid-Multi-Agent-RAG-Engine-for-Sustainable-Supply-Chain">Explore the implementation on GitHub</a>.</p>
+
+                <h3>Modeling health outcomes and equipment signals</h3>
+                <p>At CVS, I used DeepHit in PyTorch to estimate when cancer patients might reach their out-of-pocket spending limit, treating mortality as a competing event. The model achieved a concordance index of 0.84. At UC Irvine, I worked with Dr. Jana Lipkova on predicting breast cancer survival from pathology images.</p>
+                <p>At Safran Aerospace, I combined LSTMs for sequences of sensor readings with XGBoost for equipment characteristics. That predictive maintenance work saved $10,000 per aircraft per month. Earlier at Airbus, I applied Bayesian methods to security monitoring and reduced monthly alert volume by 20%. <a class="custom-link" href="/experience/">Read more about my work experience</a>.</p>
+
+                <h3>Outside work</h3>
                 <p>My interest in programming started in India, playing racing games with my older brother. Years later, while studying computer science at VIT, I got to <a href="https://github.com/pranav1601/game-using-C-" class="custom-link">build my own racing game in C++</a>. It’s still one of my favorite ways to explain how I got here.</p>
                 <p>Outside work, I follow Formula 1, play soccer, and listen to hip-hop.</p>
-                    <div class="bio-images">
+                <div class="bio-images">
                     <img src="/bio_image_1.jpg" alt="Description of Image 1">
                     <img src="/bio_image_2.jpg" alt="Description of Image 2">
                     <img src="/bio_image_3.jpg" alt="Description of Image 3">
